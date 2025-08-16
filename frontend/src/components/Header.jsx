@@ -65,17 +65,6 @@ export default function Header() {
                                 </div>
                             </div>
                             <div className='flex items-center gap-4 text-sm'>
-                                <a
-                                    href="https://www.google.com/maps/place/Jaipur,+Rajasthan/@26.8854214,75.6257413,11z/data=!3m1!4b1!4m6!3m5!1s0x396c4adf4c57e281:0xce1c63a0cf22e09!8m2!3d26.9124336!4d75.7872709!16zL20vMDE2NzIy?entry=ttu&g_ep=EgoyMDI1MDgwNC4wIKXMDSoASAFQAw%3D%3D"
-                                    target="_blank"
-                                >
-                                    <div className='flex items-center gap-2 cursor-pointer'>
-                                        <CiLocationOn size={18} />
-                                        <span>Jaipur</span>
-                                    </div>
-                                </a>
-
-
                                 {/* <a href="/addtocart"><CiShoppingCart size={18} /></a> */}
                                 <CiHeart size={18} className="cursor-pointer " />
                                 <div className='flex items-center gap-1  cursor-pointer'>
@@ -89,10 +78,8 @@ export default function Header() {
                             </div>
 
                         </div>
-
-
                         <div className='lg:flex hidden justify-end flex-wrap mt-5  items-center gap-5'>
-                            <div className="relative group">
+                            {/* <div className="relative group">
                                 <div className='p-2 hover:bg-[#1D5B86] hover:text-white rounded cursor-pointer duration-300'>
                                     <IoMdMenu onClick={() => setOpen1(!open1)} size={20} />
                                 </div>
@@ -111,17 +98,17 @@ export default function Header() {
                                         <div onClick={() => setOpen1(false)} className=' px-3 py-1 rounded cursor-pointer'>Vertical Band Sealer</div>
                                     </div>
                                 </div>
-                            </div>
+                            </div> */}
                             <a href="/" onClick={() => setOpen1(false)}>
                                 <div className="flex items-center gap-2">
                                     <IoHomeOutline /> <span>Home</span>
                                 </div>
                             </a>
-                            <div onClick={() => setOpen1(false)} className='cursor-pointer'>
+                            {/* <div onClick={() => setOpen1(false)} className='cursor-pointer'>
                                 <div className="flex items-center gap-2">
                                     <FiBox /> <span>Products</span>
                                 </div>
-                            </div>
+                            </div> */}
                             <a href="/aboutus">
                                 <div onClick={() => setOpen1(false)} className='cursor-pointer'>
                                     <div className="flex items-center gap-2">
@@ -129,32 +116,42 @@ export default function Header() {
                                     </div>
                                 </div>
                             </a>
-
-                            <div onClick={() => setOpen1(false)} className='cursor-pointer'>
-                                <div className="flex items-center gap-2">
-                                    <MdPhotoLibrary /> <span>Gallery</span>
+                            <a href="/gallery">
+                                <div onClick={() => setOpen1(false)} className='cursor-pointer'>
+                                    <div className="flex items-center gap-2">
+                                        <MdPhotoLibrary /> <span>Gallery</span>
+                                    </div>
                                 </div>
-                            </div>
-                            <div onClick={() => setOpen1(false)} className='cursor-pointer'>
+                            </a>
+
+                            {/* <div onClick={() => setOpen1(false)} className='cursor-pointer'>
                                 <div className="flex items-center gap-2">
                                     <MdVideoLibrary /> <span>Videos</span>
                                 </div>
-                            </div>
-                            <div onClick={() => setOpen1(false)} className='cursor-pointer'>
-                                <div className="flex items-center gap-2">
-                                    <FaQuoteLeft /> <span>Testimonials</span>
+                            </div> */}
+                            <a href="/testimonials">
+                                <div onClick={() => setOpen1(false)} className='cursor-pointer'>
+                                    <div className="flex items-center gap-2">
+                                        <FaQuoteLeft /> <span>Testimonials</span>
+                                    </div>
                                 </div>
-                            </div>
-                            <div onClick={() => setOpen1(false)} className='cursor-pointer'>
-                                <div className="flex items-center gap-2">
-                                    <MdContactMail /> <span>Contact Us</span>
+                            </a>
+
+                            <a href="/contactus">
+                                <div onClick={() => setOpen1(false)} className='cursor-pointer'>
+                                    <div className="flex items-center gap-2">
+                                        <MdContactMail /> <span>Contact Us</span>
+                                    </div>
                                 </div>
-                            </div>
-                            <div onClick={() => setOpen1(false)} className='cursor-pointer'>
-                                <div className="flex items-center gap-2">
-                                    <RiShieldUserLine /> <span>Privacy Policy</span>
+                            </a>
+                            <a href="/privacypolicy">
+                                <div onClick={() => setOpen1(false)} className='cursor-pointer'>
+                                    <div className="flex items-center gap-2">
+                                        <RiShieldUserLine /> <span>Privacy Policy</span>
+                                    </div>
                                 </div>
-                            </div>
+                            </a>
+
                             <a href='createproduct' onClick={() => setOpen1(false)} className='cursor-pointer'>
                                 <div className="flex items-center gap-2">
                                     <RiShieldUserLine /> <span>Admin Panel</span>
@@ -186,36 +183,48 @@ export default function Header() {
                                         </div>
 
 
-                                        <div onClick={() => setOpen(false)} className='space-y-3 gap-2 text-gray-800  cursor-pointer'>
-                                            <div className="flex items-center gap-2">
-                                                <IoHomeOutline /> <span>Home</span>
-                                            </div>
-                                            <div className="flex items-center gap-2">
+                                        <div onClick={() => setOpen(false)} className='flex flex-col gap-4 text-gray-800  cursor-pointer'>
+                                            <a href="/">
+                                                <div className="flex items-center gap-2">
+                                                    <IoHomeOutline /> <span>Home</span>
+                                                </div>
+                                            </a>
+                                            {/* <div className="flex items-center gap-2">
                                                 <MdCategory /> <span>Categories</span>
                                             </div>
                                             <div className="flex items-center gap-2">
                                                 <FiBox /> <span>Products</span>
-                                            </div>
+                                            </div> */}
                                             <a href="/aboutus">
                                                 <div className="flex items-center gap-2">
                                                     <FaUserFriends /> <span>About Us</span>
                                                 </div>
                                             </a>
-                                            <div className="flex items-center gap-2">
-                                                <MdPhotoLibrary /> <span>Gallery</span>
-                                            </div>
-                                            <div className="flex items-center gap-2">
+                                            <a href="/gallery">
+                                                <div className="flex items-center gap-2">
+                                                    <MdPhotoLibrary /> <span>Gallery</span>
+                                                </div>
+                                            </a>
+
+                                            {/* <div className="flex items-center gap-2">
                                                 <MdVideoLibrary /> <span>Videos</span>
-                                            </div>
-                                            <div className="flex items-center gap-2">
-                                                <FaQuoteLeft /> <span>Testimonials</span>
-                                            </div>
-                                            <div className="flex items-center gap-2">
-                                                <MdContactMail /> <span>Contact Us</span>
-                                            </div>
-                                            <div className="flex items-center gap-2">
-                                                <RiShieldUserLine /> <span>Privacy Policy</span>
-                                            </div>
+                                            </div> */}
+                                            <a href="/testimonials">
+                                                <div className="flex items-center gap-2">
+                                                    <FaQuoteLeft /> <span>Testimonials</span>
+                                                </div>
+                                            </a>
+                                            <a href="/contactus">
+                                                <div className="flex items-center gap-2">
+                                                    <MdContactMail /> <span>Contact Us</span>
+                                                </div>
+                                            </a>
+
+                                            <a href="/privacypolicy">
+                                                <div className="flex items-center gap-2">
+                                                    <RiShieldUserLine /> <span>Privacy Policy</span>
+                                                </div>
+                                            </a>
                                             <a href='createproduct' onClick={() => setOpen1(false)} className='cursor-pointer'>
                                                 <div className="flex items-center gap-2">
                                                     <RiShieldUserLine /> <span>Admin Panel</span>
@@ -238,20 +247,26 @@ export default function Header() {
                                     <IoHomeOutline size={25} /> <span className='text-[13px]'>Home</span>
                                 </div>
                             </a>
-                            <div className="flex flex-col items-center gap-2">
-                                <MdCategory size={25} /> <span className='text-[13px]'>Categories</span>
-                            </div>
-                            <div className="flex flex-col items-center gap-2">
-                                <FiBox size={25} /> <span className='text-[13px]'>Products</span>
-                            </div>
+                            <a href='createproduct' onClick={() => setOpen1(false)} className='cursor-pointer'>
+                                <div className="flex flex-col items-center gap-2">
+                                    <RiShieldUserLine /> <span>Admin Panel</span>
+                                </div>
+                            </a>
+                            <a href="/contactus">
+                                <div className="flex flex-col items-center gap-2">
+                                    <MdContactMail /> <span>Contact Us</span>
+                                </div>
+                            </a>
                             <a href="/aboutus">
                                 <div className="flex flex-col items-center gap-2">
                                     <FaUserFriends size={25} /> <span className='text-[13px]'>About Us</span>
                                 </div>
                             </a>
-                            <div className="flex flex-col items-center gap-2">
-                                <MdPhotoLibrary size={25} /> <span className='text-[13px]'>Gallery</span>
-                            </div>
+                            <a href="/gallery">
+                                <div className="flex flex-col items-center gap-2">
+                                    <MdPhotoLibrary size={25} /> <span className='text-[13px]'>Gallery</span>
+                                </div>
+                            </a>
                         </div>
                     </div>
                 </Container>

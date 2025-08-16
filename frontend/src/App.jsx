@@ -11,6 +11,10 @@ import CreateProduct from './adminpanel/CreateProduct'
 import ReadProduct from './adminpanel/ReadProduct'
 import UpdateProducts from './adminpanel/UpdateProducts'
 import AboutUs from './pages/AboutUs'
+import Gallery from './pages/Gallery'
+import Contactus from './pages/Contactus'
+import PrivacyPolicy from './pages/PrivacyPolicy'
+import Testimonials from './pages/Testimonial'
 
 export default function App() {
   const router = createBrowserRouter([
@@ -33,6 +37,22 @@ export default function App() {
         {
           path: '/viewdetailspage/:id',
           element: <ViewDetailspage />
+        },
+        {
+          path: '/privacypolicy',
+          element: <PrivacyPolicy />
+        },
+        {
+          path: '/testimonials',
+          element: <Testimonials />
+        },
+        {
+          path: '/gallery',
+          element: <Gallery />
+        },
+        {
+          path: "/contactus",
+          element: <Contactus />
         },
         {
           path: '/createproduct',

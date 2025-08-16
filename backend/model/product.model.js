@@ -4,8 +4,8 @@ const ProductModel = new mongoose.Schema(
     {
         sale: String,
         title: String,
-        price: Number,  
-        image: String,
+        price: Number,
+        image: String, 
         category: {
             type: String,
             required: true,
@@ -17,7 +17,8 @@ const ProductModel = new mongoose.Schema(
                 "Bakery",
                 "Superoffer2",
                 "NamkeenMaking",
-                "DairySweet"
+                "DairySweet",
+                "Gallery"
             ]
         }
     },

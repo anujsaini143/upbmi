@@ -46,6 +46,7 @@ export default function ReadProduct() {
                             <option value="Superoffer2">Superoffer2</option>
                             <option value="NamkeenMaking">NamkeenMaking</option>
                             <option value="DairySweet">DairySweet</option>
+                            <option value="Gallery">Gallery</option>
                         </select>
                     </div>
                     <a href="/createproduct">

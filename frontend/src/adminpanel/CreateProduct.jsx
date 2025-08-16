@@ -29,7 +29,7 @@ export default function CreateProduct() {
         }
     }
     return (
-        <div>
+        <div className='max-w-7xl mx-auto'>
             <div className="grid lg:grid-cols-4 md:grid-cols-3 gap-2">
                 <div className="bg-blue-600 w-full p-5 text-white font-bold">
                     Products
@@ -98,6 +98,7 @@ export default function CreateProduct() {
                                     <option value="Superoffer2">Superoffer2</option>
                                     <option value="NamkeenMaking">NamkeenMaking</option>
                                     <option value="DairySweet">DairySweet</option>
+                                    <option value="Gallery">Gallery</option>
                                 </select>
                             </div>
                         </div>
